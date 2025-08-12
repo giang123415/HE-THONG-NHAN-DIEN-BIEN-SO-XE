@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRA CỨU BIỂN SỐ XE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="container">
+        <header class="header animate-slide-down">
+            <h1>TRA CỨU BIỂN SỐ XE</h1>
+            <p>Khám phá thông tin xe nhanh chóng và dễ dàng</p>
+        </header>
+        <div class="input-container animate-slide-up">
+            <div class="input-section">
+                <label for="plate-input">Nhập biển số xe</label>
+                <div class="input-wrapper">
+                    <input type="text" id="plate-input" placeholder="VD: 51A-12345">
+                    <span class="input-glow"></span>
+                </div>
+                <button onclick="searchPlate()" class="btn btn-primary">
+                    <i class="fas fa-search btn-icon"></i> Tìm kiếm
+                </button>
+            </div>
+            <div class="upload-section">
+                <label for="image-input">Hoặc tải ảnh biển số</label>
+                <div class="upload-wrapper">
+                    <input type="file" id="image-input" accept="image/*">
+                    <span class="upload-glow"></span>
+                </div>
+                <button onclick="processImage()" class="btn btn-secondary">
+                    <i class="fas fa-upload btn-icon"></i> Xử lý ảnh
+                </button>
+            </div>
+        </div>
+        <div class="result-section" id="result-section">
+            <h2>Kết quả tra cứu</h2>
+            <div id="result" class="result-card"></div>
+        </div>
+    </div>
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+        <p>Đang xử lý...</p>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.1.0/tesseract.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
